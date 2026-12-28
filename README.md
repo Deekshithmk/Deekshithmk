@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Deekshithmk/Deekshithmk/main/assets/portrait.png" width="168" alt="Portrait of Deekshith Kesavan" />
-</p>
-
 <h1 align="center">Deekshith Kesavan</h1>
 <p align="center"><b>Senior Full-Stack AI Engineer</b> &nbsp;·&nbsp; 6+ years &nbsp;·&nbsp; Thrissur, India</p>
 <p align="center">
