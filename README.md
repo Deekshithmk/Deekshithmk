@@ -95,7 +95,3 @@ I build **production-ready GenAI and full-stack products** — from RAG pipeline
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Deekshithmk&theme=default" alt="Top languages by commit" width="340" />
   </picture>
 </p>
-
----
-
-<p align="center"><sub>📫 <b><a href="mailto:deekshith.kesavan@gmail.com">deekshith.kesavan@gmail.com</a></b> &nbsp;·&nbsp; 🌐 <a href="https://deekshith-portfolio-six.vercel.app/">deekshith-portfolio-six.vercel.app</a> &nbsp;·&nbsp; 💼 <a href="https://www.linkedin.com/in/deekshith-kesavan-b0284b190">LinkedIn</a></sub></p>
