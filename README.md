@@ -76,10 +76,10 @@ I build **production GenAI and full-stack products** — RAG pipelines, conversa
 
 | Project | Stack | Links |
 | --- | --- | --- |
-| [**Industrial Product-Selection Platform**](https://deekshith-portfolio-six.vercel.app/work/industrial-product-selection)<br/><sub>AI product selection, conversational search, and proposal generation</sub> | React · Next.js · FastAPI · Azure | [Case study →](https://deekshith-portfolio-six.vercel.app/work/industrial-product-selection) |
-| [**GenAI Product-Discovery Assistant**](https://deekshith-portfolio-six.vercel.app/work/genai-product-discovery)<br/><sub>GenAI search across 27 product lines and ~48,000 documents</sub> | React · Amazon Bedrock · OpenSearch · Redshift | [Case study →](https://deekshith-portfolio-six.vercel.app/work/genai-product-discovery) |
-| [**Conversational Support Assistant**](https://deekshith-portfolio-six.vercel.app/work/conversational-support-assistant)<br/><sub>Cited support answers that cut call volume by 15–20%</sub> | Angular · Node.js · AWS · Cognito | [Case study →](https://deekshith-portfolio-six.vercel.app/work/conversational-support-assistant) |
-| [**Enterprise Analytics Platform**](https://deekshith-portfolio-six.vercel.app/work/enterprise-analytics-platform)<br/><sub>Accessible dashboards, charting, and new datasource connectors</sub> | Angular · .NET Core · MongoDB | [Case study →](https://deekshith-portfolio-six.vercel.app/work/enterprise-analytics-platform) |
+| [**Industrial Product-Selection Platform**](https://deekshith-portfolio-six.vercel.app/work/industrial-product-selection)<br/><sub>AI product selection, conversational search, and proposal generation</sub> | React · Next.js · FastAPI · Azure | [Case study](https://deekshith-portfolio-six.vercel.app/work/industrial-product-selection) |
+| [**GenAI Product-Discovery Assistant**](https://deekshith-portfolio-six.vercel.app/work/genai-product-discovery)<br/><sub>GenAI search across 27 product lines and ~48,000 documents</sub> | React · Amazon Bedrock · OpenSearch · Redshift | [Case study](https://deekshith-portfolio-six.vercel.app/work/genai-product-discovery) |
+| [**Conversational Support Assistant**](https://deekshith-portfolio-six.vercel.app/work/conversational-support-assistant)<br/><sub>Cited support answers that cut call volume by 15–20%</sub> | Angular · Node.js · AWS · Cognito | [Case study](https://deekshith-portfolio-six.vercel.app/work/conversational-support-assistant) |
+| [**Enterprise Analytics Platform**](https://deekshith-portfolio-six.vercel.app/work/enterprise-analytics-platform)<br/><sub>Accessible dashboards, charting, and new datasource connectors</sub> | Angular · .NET Core · MongoDB | [Case study](https://deekshith-portfolio-six.vercel.app/work/enterprise-analytics-platform) |
 
 <sub>Client work is private — each case study covers the architecture, my role, and the outcomes.</sub>
 
